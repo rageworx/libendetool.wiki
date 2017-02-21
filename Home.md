@@ -11,5 +11,9 @@
 
 ## External Licenses
 
-* AES-256 : Copyright (c) 2007-2009 Ilya O. Levin, http://www.literatecode.com
-* LZMAT : (GPL) Copyright (C) 2007,2008 Vitaly Evseenko. All Rights Reserved., http://www.matcode.com/lzmat.htm
+* AES-256
+    - Copyright (c) 2007-2009 Ilya O. Levin
+    - http://www.literatecode.com
+* LZMAT
+    - (GPL) Copyright (C) 2007,2008 Vitaly Evseenko. All Rights Reserved.
+    - http://www.matcode.com/lzmat.htm
