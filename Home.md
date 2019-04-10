@@ -14,9 +14,12 @@
 * [[Encoding stream data]]
 * [[Decoding stream data]]
 
+## Recommends
+* Use openssl library for AES-256-CBC for large data.
+
 ## External Licenses
 
-* AES-256
+* AES-256 (ECM)
     - Copyright (c) 2007-2009 Ilya O. Levin
     - http://www.literatecode.com
 * LZMAT
