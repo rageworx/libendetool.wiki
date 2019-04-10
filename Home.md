@@ -5,7 +5,7 @@
 ## How build source ?
 * It you are using Code::Blocks, it could be possible to build easily by your compiler by open project file, then build it.
 * MSYS and GCC, or using native bash shell, it will no need config or modify Makefile, just make on your shell.
-* LLVM gcc, or Apple Mac OS, you may copy Makefile.llvm to Makefile, then make it.
+* LLVM gcc, or Apple Mac OS, you may user CCPREFIX as like this : `make CCPREFIX=llvm-`
 
 ## How it works:
 
