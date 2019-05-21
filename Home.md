@@ -19,9 +19,9 @@
 
 ## External Licenses
 
-* AES-256 (ECM)
-    - Copyright (c) 2007-2009 Ilya O. Levin
-    - http://www.literatecode.com
+* tiny-AES-c (CBC)
+    - Author: Kokke
+    - Source repo.: https://github.com/kokke/tiny-AES-c
 * LZMAT
     - (GPL) Copyright (C) 2007,2008 Vitaly Evseenko. All Rights Reserved.
     - http://www.matcode.com/lzmat.htm
