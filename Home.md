@@ -18,10 +18,10 @@
 * Use openssl library for AES-256-CBC for large data.
 
 ## Tested platforms
-* Windows x86 32, 64bit
-* Debian x86 32, 64bit
-* Debian armhf 32bit
-* Debian aarch64 64bit
+* Windows x86 32, 64bit - WindowsXP, Windows7, Windows10
+* Debian x86 32, 64bit - Ubuntu 16.x, Ubuntu 18.x, Linux Mint 18.x Linux Mint 19.x
+* Debian armhf 32bit - linaro LXDE (Openbox)
+* Debian aarch64 64bit - linaro LXDE (Openbox)
 
 ## External Licenses
 
