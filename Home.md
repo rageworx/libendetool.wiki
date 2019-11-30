@@ -17,6 +17,12 @@
 ## Recommends
 * Use openssl library for AES-256-CBC for large data.
 
+## Tested platforms
+* Windows x86 32, 64bit
+* Debian x86 32, 64bit
+* Debian armhf 32bit
+* Debian aarch64 64bit
+
 ## External Licenses
 
 * tiny-AES-c (CBC)
